@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Badge Notifications</string>
+    <string name="accessibility_description">Scans selected apps' visible interfaces for explicit unread-count labels. Only numeric counts are stored.</string>
+</resources>
